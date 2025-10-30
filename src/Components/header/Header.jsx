@@ -13,6 +13,7 @@ import Navigation from "./Navigation";
 
 
 
+
 const StyledBadge = styled(Badge)(({ theme }) => ({
   "& .MuiBadge-badge": {
     right: -3,
@@ -24,6 +25,7 @@ const StyledBadge = styled(Badge)(({ theme }) => ({
 
 const Header = () => {
   return (
+    <>
     <header className="bg-white">
       <div className="top-strip py-1 border-t-[1px] border-gray-250 border-b-[1px] ">
         <div className="container">
@@ -127,6 +129,7 @@ const Header = () => {
 
       <Navigation/>
     </header>
+    </>
   );
 };
 export default Header;

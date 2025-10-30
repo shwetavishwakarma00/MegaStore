@@ -14,6 +14,7 @@ body{
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   background:#f5f0f0;
+  color: rgba(0, 0, 0, 0.7);
 }
 
 .container{
@@ -28,5 +29,8 @@ header .top-strip{
 .link:hover{
  color: #ff5252;
 }
-.MuiBadge-badge{background-color: #ff5252 !important;}
+.MuiBadge-badge{background-color: #ff5252 !important; }
+nav button{text-transform: capitalize !important;  color: rgba(0, 0, 0, 0.7) !important; }
+nav button:hover{text-transform: capitalize !important; color:#ff5252  !important; }
+
 
